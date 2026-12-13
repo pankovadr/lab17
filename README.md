@@ -28,4 +28,6 @@
 7. Освободить память.
 
 ## Блок-схема
-![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.]()
+![Screenshot of a comment on a GitHub issue showing an image, added in the Markdown, of an Octocat smiling and raising a tentacle.](https://github.com/pankovadr/lab17/blob/master/Схема.drawio.png)
+## Информация о разработчике
+# Панкова Дарья Сергеевна, бИЦТ-262.
